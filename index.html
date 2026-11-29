@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Jay / Jiyay - Creative Developer Portfolio</title>
-  <meta name="description" content="Portfolio for Jay / Jiyay: websites, apps, automation prototypes, and creator projects." />
+  <title>Jiyay · Apps & Projects</title>
+  <meta name="description" content="Apps and projects by Jiyay. Explore Promislate, ReadyCheck, VoiceFileCheck, Drift, websites and automation tools." />
   <style>
     :root {
       --bg: #0f1115;
@@ -41,7 +41,7 @@
     }
 
     header {
-      min-height: 74vh;
+      min-height: 52vh;
       display: grid;
       align-content: center;
       padding: 72px 0 48px;
@@ -62,7 +62,7 @@
       margin: 0;
       font-size: clamp(3.2rem, 10vw, 7.5rem);
       line-height: 0.95;
-      letter-spacing: 0;
+      letter-spacing: -0.04em;
     }
 
     .intro {
@@ -177,21 +177,34 @@
       color: var(--muted);
       font-size: 0.92rem;
     }
+    summary {cursor:pointer;color:var(--accent-2);font-weight:700;min-height:44px}
+    details[open] p {margin-top:12px}
+    a:focus-visible,summary:focus-visible {outline:3px solid var(--accent);outline-offset:5px}
+    @media(max-width:380px){.grid{grid-template-columns:1fr} h1{font-size:3rem}}
   </style>
 </head>
 <body>
   <header>
     <p class="eyebrow">Creative developer / builder</p>
-    <h1>Jay builds websites, apps, automations, and creator tools.</h1>
-    <p class="intro">A curated view of current projects: polished client-facing sites, mobile-first product prototypes, small automation experiments, and personal creator pages.</p>
+    <h1>Useful apps.<br>Made by Jiyay.</h1>
+    <p class="intro">I build iPhone apps, websites and tools that make everyday tasks easier. Explore the projects below and find the right place to try each one.</p>
     <div class="actions">
       <a class="button" href="https://github.com/sabochico">View GitHub</a>
-      <a class="button secondary" href="https://github.com/sabochico/uwupon">Featured project</a>
+      <a class="button secondary" href="#apps">Explore my apps</a>
     </div>
   </header>
 
+  <section id="apps">
+    <h2>iPhone apps</h2>
+    <div class="grid">
+      <article class="card featured" id="promislate"><div><h3>Promislate</h3><p>Keep track of refunds, repairs and promised callbacks. Collect evidence, record conversations and know when to follow up.</p><div class="meta"><span class="tag">iPhone</span><span class="tag">Offline records</span></div></div><a href="https://apps.apple.com/app/id6838223936">View on the App Store ↗</a></article>
+      <article class="card featured" id="readycheck"><div><h3>ReadyCheck</h3><p>Reusable checklists for daily routines, packing and getting out the door. Tick off essentials, see your progress and reset for next time.</p><div class="meta"><span class="tag">iPhone &amp; iPad</span><span class="tag">Works offline</span></div></div><a href="https://apps.apple.com/app/id6835342807">View on the App Store ↗</a></article>
+      <article class="card" id="voicefilecheck"><div><h3>VoiceFileCheck</h3><p>Check audio before you send it. Inspect format, duration, sample peak and clipping risk, then prepare and share a separate export.</p><div class="meta"><span class="tag">iPhone</span><span class="tag">Audio tools</span></div></div><details><summary>Explore the features</summary><p>Import recordings, compare them against delivery requirements, listen to playback, and share a compliance report. Pro adds audio preparation tools. Public download availability is being confirmed.</p></details></article>
+      <article class="card" id="drift"><div><h3>Drift · Find Your People</h3><p>Find people to do something with. Discover meetups, connect through shared interests and make plans in your city.</p><div class="meta"><span class="tag">Social meetups</span><span class="tag">Web app</span></div></div><a href="https://driftapp.me">Explore Drift ↗</a></article>
+    </div>
+  </section>
   <section id="projects">
-    <h2>Featured Work</h2>
+    <h2>Websites &amp; experiments</h2>
     <div class="grid">
       <article class="card featured">
         <div>
@@ -204,19 +217,6 @@
           </div>
         </div>
         <a href="https://github.com/sabochico/uwupon">Open repo</a>
-      </article>
-
-      <article class="card featured">
-        <div>
-          <h3>Drift</h3>
-          <p>A mobile-first traveler meetup app with discovery, profiles, messaging, authentication, and iOS packaging groundwork.</p>
-          <div class="meta">
-            <span class="tag">Next.js</span>
-            <span class="tag">Supabase</span>
-            <span class="tag">Capacitor</span>
-          </div>
-        </div>
-        <a href="https://github.com/sabochico/v0-traveler-meetup-app">Open repo</a>
       </article>
 
       <article class="card">
@@ -248,12 +248,12 @@
   </section>
 
   <section id="focus">
-    <h2>Current Focus</h2>
-    <p class="note">I am building practical digital products with a focus on polished front-end experiences, launch-ready websites, mobile-first social apps, and useful automation. This portfolio is kept intentionally small so the strongest work is easy to find.</p>
+    <h2>About my work</h2>
+    <p class="note">I am building practical digital products with a focus on polished front-end experiences, launch-ready websites, mobile-first social apps, and useful automation. My app source repositories are private. The links above take you to the products and public project information.</p>
   </section>
 
   <footer>
-    <span>Jay / Jiyay - Portfolio</span>
+    <span>Jiyay · Apps &amp; Projects</span>
   </footer>
 </body>
 </html>
